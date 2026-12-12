@@ -8,10 +8,10 @@ Installers for the 1Remote host app: the part that runs on your computer and ser
 |---|---|
 | macOS (Intel + Apple silicon) | `1Remote-macos-universal.dmg` |
 
-## macOS: first launch
+## First launch
 
-The app is not notarized yet, so macOS may refuse to open it the first time. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to the 1Remote message.
+The macOS app is signed and notarized by Apple. On first launch the app installs its bundled host into `~/.1remote` (it needs Node.js 22.14 or newer, and downloads it if missing). Then scan the QR code from https://1remote.infinyt.app on your phone to pair.
 
-On first launch the app installs its bundled host into `~/.1remote` (it needs Node.js 22.14 or newer, and downloads it if missing). Then scan the QR code from https://1remote.infinyt.app on your phone to pair.
+The desktop app updates itself from this repository's latest release.
 
 This repository only holds release files; there is no source code here.
